@@ -1,0 +1,15 @@
+# The same packages for a plain Python virtual environment (venv + pip).
+#   python -m venv .venv
+#   .venv\Scripts\activate        (Windows)
+#   source .venv/bin/activate     (macOS / Linux)
+#   pip install -r setup/requirements.txt
+jupyterlab
+ipykernel
+numpy
+pandas
+matplotlib
+seaborn
+plotnine
+scipy
+openpyxl
+biopython

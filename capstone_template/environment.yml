@@ -1,0 +1,19 @@
+# Course environment for "Python for Biologists"
+# Create it with:   conda env create -f setup/environment.yml
+# Activate it with: conda activate pybio
+name: my_project   # change me
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - ipykernel
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - plotnine
+  - scipy
+  - openpyxl
+  - biopython
